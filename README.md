@@ -1,5 +1,5 @@
-## The tool can let it be lkm to permanent
-But need unlock bootloader ##
+## The tool can let it be lkm to permanent ##
+But need unlock bootloader
 
 ### Flash tool usage ###
 ---
@@ -9,4 +9,3 @@ But need unlock bootloader ##
      FlashBoot.sh: give boot bin file or hand write 
 ---
 ##### git clone https://github.com/FFflowerfire/BootFlash #####
----
