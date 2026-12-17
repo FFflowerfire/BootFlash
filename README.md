@@ -1,8 +1,7 @@
 ## The tool can let it be lkm to permanent
 But need unlock bootloader ##
----
-# Flash tool usage #
----
+
+Flash tool usage
 
 the tool usage:
     BTD.sh: Give a backup data
