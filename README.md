@@ -9,5 +9,5 @@ the tool usage:
     FlashBoot.sh: give boot bin file or hand write
 
 ---
-git clone https://github.com/FFflowerfire/BootFlash
+# git clone https://github.com/FFflowerfire/BootFlash #
 ---
